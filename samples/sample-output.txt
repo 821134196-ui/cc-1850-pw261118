@@ -1,0 +1,2 @@
+sample: wrote 3 pages + root 2 to sample.pidx
+sample: crash points at byte offsets: 68 164 260 276

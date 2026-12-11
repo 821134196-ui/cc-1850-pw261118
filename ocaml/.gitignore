@@ -1,0 +1,16 @@
+# OCaml build artifacts
+*.cmi
+*.cmx
+*.cmt
+*.cmti
+*.o
+*.a
+*.annot
+# Binaries
+checker
+vercheck
+file_suite
+extract_check
+# Extraction copied here by scripts/build.sh
+decode_ext.ml
+decode_ext.mli
